@@ -1,6 +1,8 @@
 # props
 
+> 外部屬性  
 > 利用 props 發揮元件的重複利用性
+> 可使用function或[class](class)
 
 
 ```javascript

@@ -1,8 +1,9 @@
 # component
 
-> 元件必須使用大駝峰命名
-
-> 將重複的code取出重構(使用[props](props)重複利用)
+> 元件必須使用大駝峰命名  
+> 將重複的code取出重構(使用[props](props)重複利用)  
+> 可以用class產生也能用function  
+> 使用function可以節省記憶體的使用  
 
 ```js
 function App() {
@@ -70,7 +71,7 @@ ReactDOM.render(<App />, rootElement);
 
 ## construct
 
-- 當你建立一個constructor, 必須要有super(), 若沒有super()會報錯
+- 建立一個constructor, 必須要有super(), 若沒有super()會報錯
 - 而需不需要super(props), 則看你會不會用到props
 - 通常我們會在constructor內設定state初始值
 - 若要改變state, 必須使用setState()
